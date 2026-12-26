@@ -1,0 +1,156 @@
+/* 1. Use a more-intuitive box-sizing model */
+*,
+*::before,
+*::after {
+    box-sizing: border-box;
+}
+
+/* 2. Remove default margin */
+* {
+    margin: 0;
+}
+
+/* 3. Improve text rendering and line-height */
+body {
+    line-height: 1.5;
+    -webkit-font-smoothing: antialiased;
+}
+
+/* 4. Improve media defaults */
+img,
+picture,
+video,
+canvas,
+svg {
+    display: block;
+    max-width: 100%;
+}
+
+/* 5. Inherit fonts for form controls */
+input,
+button,
+textarea,
+select {
+    font: inherit;
+}
+
+/* 6. Avoid text overflows */
+p,
+h1,
+h2,
+h3,
+h4,
+h5,
+h6 {
+    overflow-wrap: break-word;
+}
+
+body {
+    font-family: 'DM Sans', Arial, sans-serif;
+    background: #fafaf9;
+    color: #171717;
+}
+
+h1,
+h2,
+h3,
+.brand {
+    font-family: 'Space Grotesk', Arial, sans-serif;
+    font-weight: 700;
+    letter-spacing: -0.03em;
+}
+
+a,
+button,
+summary,
+.card {
+    transition: 0.2s;
+}
+
+.btn {
+    border-radius: 999px;
+    padding: 0.65rem 1.25rem;
+    font-weight: 700;
+}
+
+.btn:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 8px 18px rgba(23, 23, 23, 0.3);
+}
+
+.nav-link {
+    border-radius: 999px;
+    padding: 0.5rem 0.9rem;
+}
+
+.nav-link:hover,
+.nav-link[aria-current] {
+    background: #d9f99d;
+    color: #171717;
+}
+
+.foot-link:hover {
+    color: #d9f99d;
+    text-decoration: underline;
+}
+
+a.underline:hover {
+    color: #171717;
+}
+
+.card {
+    display: block;
+    overflow: hidden;
+    border-radius: 1.5rem;
+    border: 1px solid #e7e5e4;
+}
+
+.card:hover {
+    transform: translateY(-4px);
+    box-shadow: 0 12px 24px rgba(23, 23, 23, 0.18);
+}
+
+.btn[aria-current] {
+    outline: 3px solid #171717;
+}
+
+.box {
+    border: 1px solid #e7e5e4;
+    border-radius: 0.5rem;
+}
+
+.box label {
+    display: block;
+    padding: 0.6rem 1rem;
+    border-bottom: 1px solid #e7e5e4;
+    font-size: 0.75rem;
+    text-transform: uppercase;
+}
+
+.box input,
+.box textarea,
+.box select {
+    width: 100%;
+    padding: 0.75rem 1rem;
+    background: transparent;
+}
+
+.box:has(:user-valid) {
+    border-color: #16a34a;
+    background: #f0fdf4;
+}
+
+.box:has(:user-invalid) {
+    border-color: #dc2626;
+}
+
+:focus-visible {
+    outline: 3px solid #f59e0b;
+    outline-offset: 2px;
+}
+
+@media (prefers-reduced-motion: reduce) {
+    * {
+        transition: none !important;
+    }
+}

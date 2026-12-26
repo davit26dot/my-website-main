@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>About us | Pixel</title>
+  <meta name="description" content="Learn about the Pixel marketplace.">
+  <meta property="og:title" content="About us | Pixel">
+  <meta property="og:description" content="Learn about the Pixel marketplace.">
+  <meta property="og:type" content="website">
+  <link rel="icon" href="favicon.svg" type="image/svg+xml">
+  <link
+    href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;600;700&family=Space+Grotesk:wght@700&display=swap"
+    rel="stylesheet">
+  <script src="https://cdn.tailwindcss.com"></script>
+  <link rel="stylesheet" href="style.css">
+</head>
+
+<body class="flex min-h-screen flex-col">
+  <header class="sticky top-0 z-10 bg-neutral-900 text-white">
+    <div class="mx-auto flex max-w-6xl items-center justify-between px-4 py-4">
+      <a href="index.html" class="brand flex items-center gap-2 text-xl"><img class="h-12 w-12 object-contain"
+          src="favicon.svg" alt="Pixel Logo">Pixel</a>
+      <nav aria-label="Main" class="hidden gap-1 lg:flex">
+        <a href="index.html" class="nav-link">Home</a>
+        <a href="categories.html" class="nav-link">Categories</a>
+        <a href="sell-online.html" class="nav-link">Sell online</a>
+        <a href="reviews.html" class="nav-link">Reviews</a>
+        <a href="vip.html" class="nav-link">VIP</a>
+        <a href="about.html" class="nav-link" aria-current="page">About us</a>
+        <a href="contact.html" class="nav-link">Contact us</a>
+      </nav>
+      <a href="login.html" class="btn hidden bg-lime-200 text-neutral-900 lg:inline-block">Log in</a>
+      <details class="lg:hidden">
+        <summary class="btn cursor-pointer list-none border border-white">Menu</summary>
+        <nav aria-label="Mobile" class="absolute inset-x-0 top-full flex flex-col gap-2 bg-neutral-900 p-4">
+          <a href="index.html" class="nav-link">Home</a>
+          <a href="categories.html" class="nav-link">Categories</a>
+          <a href="sell-online.html" class="nav-link">Sell online</a>
+          <a href="reviews.html" class="nav-link">Reviews</a>
+          <a href="vip.html" class="nav-link">VIP</a>
+          <a href="about.html" class="nav-link" aria-current="page">About us</a>
+          <a href="contact.html" class="nav-link">Contact us</a>
+          <a href="login.html" class="btn bg-lime-200 text-neutral-900">Log in</a>
+        </nav>
+      </details>
+    </div>
+  </header>
+  <main class="mx-auto w-full max-w-6xl flex-1 px-4 py-10">
+    <h1 class="text-3xl sm:text-5xl">About us</h1>
+    <p class="mt-4 mb-8 max-w-xl text-lg">Welcome to Pixel! We are a platform that allows you to sell and buy products
+      online.</p>
+    <a href="categories.html" class="btn bg-neutral-900 text-white inline-block">Browse categories</a>
+  </main>
+  <footer class="bg-neutral-900 px-4 py-8 text-center text-neutral-400">
+    <p class="mb-3 flex flex-wrap justify-center gap-5">
+      <a class="foot-link" href="reviews.html">Reviews</a>
+      <a class="foot-link" href="vip.html">VIP</a>
+      <a class="foot-link" href="about.html">About us</a>
+      <a class="foot-link" href="contact.html">Contact us</a>
+
+    </p>
+    <p>&copy; 2026 Pixel. All rights reserved.</p>
+  </footer>
+</body>
+
+</html>

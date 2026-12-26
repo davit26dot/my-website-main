@@ -1,0 +1,115 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Create a listing | Pixel</title>
+  <meta name="description" content="Give your old things a new home.">
+  <meta property="og:title" content="Create a listing | Pixel">
+  <meta property="og:description" content="Give your old things a new home.">
+  <meta property="og:type" content="website">
+  <link rel="icon" href="favicon.svg" type="image/svg+xml">
+  <link
+    href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;600;700&family=Space+Grotesk:wght@700&display=swap"
+    rel="stylesheet">
+  <script src="https://cdn.tailwindcss.com"></script>
+  <link rel="stylesheet" href="style.css">
+</head>
+
+<body class="flex min-h-screen flex-col">
+  <header class="sticky top-0 z-10 bg-neutral-900 text-white">
+    <div class="mx-auto flex max-w-6xl items-center justify-between px-4 py-4">
+      <a href="index.html" class="brand flex items-center gap-2 text-xl"><img class="h-12 w-12 object-contain"
+          src="favicon.svg" alt="Pixel Logo">Pixel</a>
+      <nav aria-label="Main" class="hidden gap-1 lg:flex">
+        <a href="index.html" class="nav-link">Home</a>
+        <a href="categories.html" class="nav-link">Categories</a>
+        <a href="sell-online.html" class="nav-link" aria-current="page">Sell online</a>
+        <a href="reviews.html" class="nav-link">Reviews</a>
+        <a href="vip.html" class="nav-link">VIP</a>
+        <a href="about.html" class="nav-link">About us</a>
+        <a href="contact.html" class="nav-link">Contact us</a>
+      </nav>
+      <a href="login.html" class="btn hidden bg-lime-200 text-neutral-900 lg:inline-block">Log in</a>
+      <details class="lg:hidden">
+        <summary class="btn cursor-pointer list-none border border-white">Menu</summary>
+        <nav aria-label="Mobile" class="absolute inset-x-0 top-full flex flex-col gap-2 bg-neutral-900 p-4">
+          <a href="index.html" class="nav-link">Home</a>
+          <a href="categories.html" class="nav-link">Categories</a>
+          <a href="sell-online.html" class="nav-link" aria-current="page">Sell online</a>
+          <a href="reviews.html" class="nav-link">Reviews</a>
+          <a href="vip.html" class="nav-link">VIP</a>
+          <a href="about.html" class="nav-link">About us</a>
+          <a href="contact.html" class="nav-link">Contact us</a>
+          <a href="login.html" class="btn bg-lime-200 text-neutral-900">Log in</a>
+        </nav>
+      </details>
+    </div>
+  </header>
+  <main class="mx-auto w-full max-w-6xl flex-1 px-4 py-10">
+    <div class="grid overflow-hidden rounded-3xl border border-stone-200 bg-white md:grid-cols-2">
+      <aside class="relative bg-neutral-900 text-white">
+        <img class="absolute inset-0 h-full w-full object-cover"
+          src="https://www.beautifulhomes.asianpaints.com/content/dam/asianpaintsbeautifulhomes/spaces/living-rooms/decorative-items-to-choose-for-your-living-room/wall-decoration-items-for-your-living-room.jpg"
+          alt="">
+        <div class="absolute inset-0 bg-black/60"></div>
+        <div class="relative flex h-full flex-col justify-center gap-8 p-8 lg:p-14">
+          <div>
+            <p class="text-3xl font-bold">Sell on Pixel</p>
+            <p class="mt-3 text-neutral-300">Give your old things a new home.</p>
+          </div>
+          <div>
+            <h2 class="text-base">1. Describe</h2>
+            <p class="mt-1 text-lime-200">Name your item and pick a category.</p>
+          </div>
+          <div>
+            <h2 class="text-base">2. Set a price</h2>
+            <p class="mt-1 text-lime-200">Choose what it is worth.</p>
+          </div>
+          <div>
+            <h2 class="text-base">3. Submit</h2>
+            <p class="mt-1 text-lime-200">Send your listing.</p>
+          </div>
+        </div>
+      </aside>
+      <section class="p-6 sm:p-10">
+        <h1 class="mb-8 text-center text-2xl">Create a listing</h1>
+        <form action="listed.html" method="get" class="space-y-4">
+          <div class="box"><label for="product-name">Product name *</label><input id="product-name" type="text"
+              placeholder="Eg. Wooden chair" required></div>
+          <div class="box"><label for="category">Category *</label><select id="category" required>
+              <option value="">Choose a category</option>
+              <option>Electronics</option>
+              <option>Clothes and accessories</option>
+              <option>Sports and Gym Equipment</option>
+              <option>Furniture and decoration items</option>
+              <option>Hobbies and outdoor activities</option>
+              <option>Books and e-books</option>
+              <option>Home Renovation</option>
+              <option>Kids world</option>
+              <option>Pet Accessories</option>
+            </select></div>
+          <div class="box"><label for="price">Price ($) *</label><input id="price" type="number" placeholder="25"
+              min="0" step="0.01" required></div>
+          <div class="box"><label for="description">Description *</label><textarea id="description" rows="4"
+              placeholder="Condition, size, colour" required></textarea></div>
+          <div class="text-center"><button type="submit" class="btn bg-emerald-700 text-white">Create listing</button>
+          </div>
+        </form>
+      </section>
+    </div>
+  </main>
+  <footer class="bg-neutral-900 px-4 py-8 text-center text-neutral-400">
+    <p class="mb-3 flex flex-wrap justify-center gap-5">
+      <a class="foot-link" href="reviews.html">Reviews</a>
+      <a class="foot-link" href="vip.html">VIP</a>
+      <a class="foot-link" href="about.html">About us</a>
+      <a class="foot-link" href="contact.html">Contact us</a>
+
+    </p>
+    <p>&copy; 2026 Pixel. All rights reserved.</p>
+  </footer>
+</body>
+
+</html>
